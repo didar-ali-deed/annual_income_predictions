@@ -1,0 +1,101 @@
+{
+    "model": "RandomForest",
+    "timestamp": "2026-12-16T23:32:03.138362+00:00",
+    "dataset": {
+        "total_samples": 48842,
+        "training_samples": 39073,
+        "testing_samples": 9769,
+        "numerical_features": [
+            "age",
+            "fnlwgt",
+            "education-num",
+            "capital-gain",
+            "capital-loss",
+            "hours-per-week"
+        ],
+        "categorical_features": [
+            "workclass",
+            "education",
+            "marital-status",
+            "occupation",
+            "relationship",
+            "race",
+            "sex",
+            "native-country"
+        ]
+    },
+    "cross_validation": {
+        "RandomForest": {
+            "mean_f1": 0.7032216056968353,
+            "std_f1": 0.006197784353982042,
+            "fold_scores": [
+                0.6973211819939243,
+                0.7117849758787044,
+                0.7005586592178771
+            ]
+        },
+        "ExtraTrees": {
+            "mean_f1": 0.669343222899235,
+            "std_f1": 0.0003462974025084955,
+            "fold_scores": [
+                0.668971699321296,
+                0.6698053187428425,
+                0.6692526506335661
+            ]
+        }
+    },
+    "metrics": {
+        "accuracy": 0.8372402497696796,
+        "precision": 0.6233509234828496,
+        "recall": 0.8083832335329342,
+        "f1_score": 0.7039106145251397,
+        "roc_auc": 0.9182264112411892
+    },
+    "classification_report": {
+        "<=50K": {
+            "precision": 0.9335015585572213,
+            "recall": 0.8463194724801507,
+            "f1-score": 0.8877752682100508,
+            "support": 7431.0
+        },
+        ">50K": {
+            "precision": 0.6233509234828496,
+            "recall": 0.8083832335329342,
+            "f1-score": 0.7039106145251397,
+            "support": 2338.0
+        },
+        "accuracy": 0.8372402497696796,
+        "macro avg": {
+            "precision": 0.7784262410200354,
+            "recall": 0.8273513530065424,
+            "f1-score": 0.7958429413675953,
+            "support": 9769.0
+        },
+        "weighted avg": {
+            "precision": 0.8592736759895193,
+            "recall": 0.8372402497696796,
+            "f1-score": 0.8437712186332955,
+            "support": 9769.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            6289,
+            1142
+        ],
+        [
+            448,
+            1890
+        ]
+    ],
+    "target_classes": [
+        "<=50K",
+        ">50K"
+    ],
+    "positive_class": ">50K",
+    "configuration": {
+        "test_size": 0.2,
+        "cv_folds": 3,
+        "random_state": 42
+    }
+}

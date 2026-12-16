@@ -1,0 +1,44 @@
+{
+    "model_name": "RandomForest",
+    "target_column": "income",
+    "target_classes": [
+        "<=50K",
+        ">50K"
+    ],
+    "positive_class": ">50K",
+    "numerical_columns": [
+        "age",
+        "fnlwgt",
+        "education-num",
+        "capital-gain",
+        "capital-loss",
+        "hours-per-week"
+    ],
+    "categorical_columns": [
+        "workclass",
+        "education",
+        "marital-status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "native-country"
+    ],
+    "input_columns": [
+        "age",
+        "workclass",
+        "fnlwgt",
+        "education",
+        "education-num",
+        "marital-status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "capital-gain",
+        "capital-loss",
+        "hours-per-week",
+        "native-country"
+    ],
+    "feature_count": 14
+}

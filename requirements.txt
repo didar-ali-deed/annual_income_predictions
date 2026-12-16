@@ -62,6 +62,7 @@ rich-toolkit==0.20.6
 rignore==0.8.1
 scikit-learn==1.9.1
 scipy==1.17.1
+seaborn==0.13.2
 sentry-sdk==3.1.0
 shellingham==1.5.4
 starlette==1.10.0
