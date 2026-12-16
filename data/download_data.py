@@ -14,4 +14,4 @@ x = adult.data.features
 y = adult.data.targets
 
 df=pd.concat([x,y],axis=1)
-df.to_csv(DATA/'data.csv')
+df.to_csv(DATA/'adult.csv',index=False)
