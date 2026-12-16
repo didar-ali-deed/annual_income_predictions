@@ -3,3 +3,4 @@
 *.csv
 *.pytest
 __pycache__/
+*.joblib
